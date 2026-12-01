@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Floor
+    uniqueID: 4219575083
+    locked: 0
+  - name: GroundHighlight
+    uniqueID: 168811425
+    locked: 0
+  - name: DebugHighlight
+    uniqueID: 4284222475
+    locked: 0
+  - name: Props
+    uniqueID: 3811335947
+    locked: 0
+  - name: MoveMarkerLinesFront
+    uniqueID: 3071599771
+    locked: 0
+  - name: MoveMarkerLinesBack
+    uniqueID: 1285198207
+    locked: 0
+  m_RenderingLayers:
+  - Default
